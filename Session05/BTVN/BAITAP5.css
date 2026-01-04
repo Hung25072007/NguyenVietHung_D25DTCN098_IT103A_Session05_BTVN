@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.opinion {
+    text-align: center;
+    background-color: white;
+}
+
+h2 {
+    color: #1e90ff;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+}
+
+.information {
+    border: 1px solid #1e90ff;
+    text-align: center;
+}
+
+
+button {
+    background-color: #1e90ff;
+    color: white;
+}
